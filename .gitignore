@@ -1,0 +1,16 @@
+/build/
+/work/
+/cache/
+/.venv/
+__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.o
+*.db
+*.db-*
+*.f8
+*.h5
+.ruff_cache/
+.DS_Store
+Thumbs.db

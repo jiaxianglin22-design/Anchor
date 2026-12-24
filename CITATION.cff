@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software and record the commit used for your measurements."
+type: software
+title: "Anchor: Joint Search over Block Distances for Output-Sensitive Threshold Session Queries"
+authors:
+  - family-names: Lin
+    given-names: Jiaxiang
+    affiliation: "Northeastern University at Qinhuangdao"
+  - family-names: Fu
+    given-names: Zhiyuan
+    affiliation: "College of Resources and Environment, University of Chinese Academy of Sciences"
+repository-code: "https://github.com/jiaxianglin22-design/Anchor"
+license: MIT
+keywords:
+  - time series
+  - session queries
+  - succinct indexes
+  - query processing
+  - SQLite
