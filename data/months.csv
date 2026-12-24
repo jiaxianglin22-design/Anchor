@@ -1,0 +1,13 @@
+month,url,sha256
+1,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/79c707ac-dcd6-4f08-80e3-10a6ba92647c/download/fnew-2024-1.csv,3e3e313f3f251fcca59d86118ae77360183920263bab5fee6e9f0465f607f930
+2,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/4e24d459-3688-4c8c-8323-f1d38a0564a2/download/fnew-2024-2.csv,7918f6215c40e052638e3686a7d3ad56a4ff8ceb580cc2d9a67955eb51117b25
+3,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/f6df9f02-458e-476e-9e04-9f71ac577eeb/download/fnew-2024-3.csv,fb4c00bb92d1779d60c2e4667c3eef797d0ba28277415a961f045204a8d63164
+4,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/d4e3ca9c-ef92-4337-8ac7-b7e8232a94f4/download/fnew-2024-4.csv,96852243521d428b4854787467200e44c2a4a4af16be1d5910b762dc1fd1d6c7
+5,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/755fc810-1a55-4dc7-9692-84cc4a33fdcf/download/fnew-2024-5.csv,ad7b0c6f28e2aef663976822d4c39de8c0dc28167a38e6c12a317b5f979474f5
+6,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/c19ba72b-64ee-41f8-ba2d-2fdb4f5c1550/download/fnew-2024-6.csv,aec070a6289f943147fdf4de9f4ec46f621d4bb7e8a4ada9c9291faf07782400
+7,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/5dd3bbc6-40d1-41d4-a8d0-cfefef11c099/download/fnew-2024-7.csv,8df8543be09f6f8ac5d05a786509a332361fcd31685fb8c9336f5dbf2da3bd4c
+8,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/e5a24d28-a344-4969-970a-ffda612931a7/download/fnew-2024-8.csv,49b89d9471b78b86f9609e14771237825143f89c77987809a39cdb8d2c5db032
+9,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/894b8dee-ad54-4f89-9f95-3f90661c3547/download/fnew-2024-9.csv,0ecf47608c0f2f05f9386fe0426576561902fd54dc777df77dcd38a1f29006c8
+10,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/0c45a551-bda2-450c-9f41-b3185e643824/download/fnew-2024-10.csv,1339bb57279b924a6108769c6bbc31f8c05823f767c5fcf3c46e0355303e9983
+11,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/d83124cd-5f18-4bd3-b956-001914585d0f/download/fnew-2024-11.csv,896959000f315f720154e715a32d74692bff919e00fdebaa78c257a8cd68d606
+12,https://api.neso.energy/dataset/cb1cc925-ecd8-4406-b021-3a3f368196e1/resource/ac188a3c-9e52-40ce-8795-874e951327cb/download/fnew-2024-12.csv,5239c449aaf6ad149e10cbb50a86e48e5d0fd1b07722af30a2bbfaab358f7295

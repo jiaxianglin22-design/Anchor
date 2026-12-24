@@ -1,0 +1,14 @@
+key,label,suite,n,queries,short_queries,intervals,short_intervals,sha256,source
+air,Air,regular,35064,560,30,10612,9881,3cd4f59022eae0ecf69c8ef4c19a4ae01270f214083d13b539daa260acd0ba8a,https://doi.org/10.24432/C5RK5G
+water,River,regular,34334,560,30,7304,6115,ed8a993b1867c5aa5dc647df465f2fd7af9d3485c9d20b60b3776cec3a48ad83,https://waterdata.usgs.gov/monitoring-location/USGS-01646500/
+power,Power,regular,140256,560,30,19481,17916,c16dbc9a2397d0f1aa36448f83c5d823ac33e105824c319c9ef8257e773255da,https://doi.org/10.24432/C58C86
+pam,Wrist,regular,376417,560,30,57856,45671,9d431ebd065eefd2308e1e6604f53b64b5cd13ddcf9cce6f2b6f63bc530f63e4,https://doi.org/10.24432/C5NW2H
+home,Home,regular,2075259,560,30,295080,234564,59842b13478474f7423e5313059f4234fa88a3a24ac7c81b7a51036adf3756ae,https://doi.org/10.24432/C58K54
+freq,GB,regular,2592000,560,30,211102,91582,776ff3ba008eb34141ecb618cad62d1383bf2fbfd18c53cec0f58f5bf25d6eb7,https://www.neso.energy/data-portal/system-frequency-data
+gas,Gas,regular,4000000,560,30,92731,61019,2d622144d68b5355aa3e32708697cf9fb03fa08b2393c984dadf325337924efb,https://doi.org/10.24432/C5WP4C
+appliances,Appl.,regular,19735,560,30,8576,8017,778328ed73d23c2a63bd96d783d4041864d90fd99055477a8e08f62861604c56,https://archive.ics.uci.edu/dataset/374/appliances+energy+prediction
+jena,Jena,regular,420551,560,30,30590,18067,ffbd8807a319a9220955b3322081ffac68f5211280006cfc2af3b8d1a91f0bf5,https://storage.googleapis.com/tensorflow/tf-keras-datasets/jena_climate_2009_2016.csv.zip
+grid10,Grid,scale,10000000,64,12,273527,189085,c651fd22cf11c0685c6dca1430eca0fd53a1c561b50fec314970f23dd7123119,https://www.neso.energy/data-portal/system-frequency-data
+wave10,H1,scale,10000000,64,12,685944,553401,35f82935ee3d574b727fa0fd85fbcaab2a9dc7b43be75cd08f3630ea308a3d4f,https://doi.org/10.7935/82H3-HH23
+market10,Trade,scale,10000000,64,12,12391,10490,37901ffd79b69f63367b9a7180d82b7dfb083ae2bcd24295b07a6ddfc82dde74,https://data.binance.vision/?prefix=data/spot/daily/trades/BTCUSDT/
+market100,Trade100,scale,100000000,64,12,26918,22166,87d7d948960dc49283f4c4b490576520b83b9ec80f48950663a39bcbf4769b3a,https://data.binance.vision/?prefix=data/spot/daily/trades/BTCUSDT/
